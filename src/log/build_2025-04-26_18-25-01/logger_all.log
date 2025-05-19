@@ -1,0 +1,172 @@
+[0.352s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.353s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f1f9d2a1ba0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f1f9d2a1510>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f1f9d2a1510>>, mixin_verb=('build',))
+[0.853s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.853s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.853s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.854s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.854s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.854s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.855s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/vscode_ros2_workspace/src'
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.855s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.856s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extensions ['ignore', 'ignore_ament_install']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extension 'ignore'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extension 'ignore_ament_install'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extensions ['colcon_pkg']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extension 'colcon_pkg'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extensions ['colcon_meta']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extension 'colcon_meta'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extensions ['ros']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(my_killer_bot) by extension 'ros'
+[0.903s] DEBUG:colcon.colcon_core.package_identification:Package 'my_killer_bot' with type 'ros.ament_cmake' and name 'my_killer_bot'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extensions ['ignore', 'ignore_ament_install']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extension 'ignore'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extension 'ignore_ament_install'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extensions ['colcon_pkg']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extension 'colcon_pkg'
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extensions ['colcon_meta']
+[0.906s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extension 'colcon_meta'
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extensions ['ros']
+[0.907s] Level 1:colcon.colcon_core.package_identification:_identify(slam_ekf) by extension 'ros'
+[0.910s] DEBUG:colcon.colcon_core.package_identification:Package 'slam_ekf' with type 'ros.ament_python' and name 'slam_ekf'
+[0.911s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.911s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.912s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.912s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.912s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.028s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_args' from command line to 'None'
+[1.028s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_target' from command line to 'None'
+[1.029s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.029s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_clean_cache' from command line to 'False'
+[1.029s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_clean_first' from command line to 'False'
+[1.030s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'cmake_force_configure' from command line to 'False'
+[1.030s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'ament_cmake_args' from command line to 'None'
+[1.030s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'catkin_cmake_args' from command line to 'None'
+[1.031s] Level 5:colcon.colcon_core.verb:set package 'my_killer_bot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.031s] DEBUG:colcon.colcon_core.verb:Building package 'my_killer_bot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot', 'merge_install': False, 'path': '/workspaces/vscode_ros2_workspace/src/my_killer_bot', 'symlink_install': False, 'test_result_base': None}
+[1.033s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_args' from command line to 'None'
+[1.033s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_target' from command line to 'None'
+[1.033s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.034s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_clean_cache' from command line to 'False'
+[1.034s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_clean_first' from command line to 'False'
+[1.034s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'cmake_force_configure' from command line to 'False'
+[1.034s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'ament_cmake_args' from command line to 'None'
+[1.035s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'catkin_cmake_args' from command line to 'None'
+[1.035s] Level 5:colcon.colcon_core.verb:set package 'slam_ekf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.035s] DEBUG:colcon.colcon_core.verb:Building package 'slam_ekf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/vscode_ros2_workspace/src/build/slam_ekf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/vscode_ros2_workspace/src/install/slam_ekf', 'merge_install': False, 'path': '/workspaces/vscode_ros2_workspace/src/slam_ekf', 'symlink_install': False, 'test_result_base': None}
+[1.036s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.046s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.047s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/vscode_ros2_workspace/src/my_killer_bot' with build type 'ament_cmake'
+[1.048s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/vscode_ros2_workspace/src/my_killer_bot'
+[1.053s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.053s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.054s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.083s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspaces/vscode_ros2_workspace/src/slam_ekf' with build type 'ament_python'
+[1.084s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_ekf', 'ament_prefix_path')
+[1.085s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/ament_prefix_path.ps1'
+[1.089s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/ament_prefix_path.dsv'
+[1.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/ament_prefix_path.sh'
+[1.093s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.093s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[2.014s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspaces/vscode_ros2_workspace/src/slam_ekf'
+[2.015s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.015s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[2.067s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[2.123s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_killer_bot)
+[2.125s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[2.137s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot' for CMake module files
+[2.138s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot' for CMake config files
+[2.139s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_killer_bot', 'cmake_prefix_path')
+[2.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.ps1'
+[2.141s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.dsv'
+[2.142s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.sh'
+[2.144s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/bin'
+[2.144s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/lib/pkgconfig/my_killer_bot.pc'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/lib/python3.10/site-packages'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/bin'
+[2.146s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.ps1'
+[2.148s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.dsv'
+[2.150s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.sh'
+[2.152s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.bash'
+[2.153s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.zsh'
+[2.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/colcon-core/packages/my_killer_bot)
+[2.157s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_killer_bot)
+[2.160s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot' for CMake module files
+[2.161s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot' for CMake config files
+[2.162s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_killer_bot', 'cmake_prefix_path')
+[2.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.ps1'
+[2.165s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.dsv'
+[2.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/hook/cmake_prefix_path.sh'
+[2.168s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/bin'
+[2.169s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/lib/pkgconfig/my_killer_bot.pc'
+[2.172s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/lib/python3.10/site-packages'
+[2.174s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/bin'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.ps1'
+[2.178s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.dsv'
+[2.179s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.sh'
+[2.181s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.bash'
+[2.184s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.zsh'
+[2.187s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/colcon-core/packages/my_killer_bot)
+[3.414s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/vscode_ros2_workspace/src/slam_ekf': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf/install.log --single-version-externally-managed install_data
+[4.420s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf' for CMake module files
+[4.424s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf' for CMake config files
+[4.426s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/lib'
+[4.427s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/bin'
+[4.427s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/lib/pkgconfig/slam_ekf.pc'
+[4.428s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/lib/python3.10/site-packages'
+[4.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_ekf', 'pythonpath')
+[4.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/pythonpath.ps1'
+[4.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/vscode_ros2_workspace/src/slam_ekf' returned '0': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf/install.log --single-version-externally-managed install_data
+[4.435s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/pythonpath.dsv'
+[4.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/hook/pythonpath.sh'
+[4.439s] Level 1:colcon.colcon_core.environment:checking '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/bin'
+[4.440s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_ekf)
+[4.441s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/package.ps1'
+[4.447s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/package.dsv'
+[4.449s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/package.sh'
+[4.450s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/package.bash'
+[4.450s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/slam_ekf/package.zsh'
+[4.451s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/vscode_ros2_workspace/src/install/slam_ekf/share/colcon-core/packages/slam_ekf)
+[4.452s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.453s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.454s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.454s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.477s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[4.478s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.478s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.478s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.486s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[4.487s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/vscode_ros2_workspace/src/install/local_setup.ps1'
+[4.492s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/vscode_ros2_workspace/src/install/_local_setup_util_ps1.py'
+[4.498s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/vscode_ros2_workspace/src/install/setup.ps1'
+[4.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/vscode_ros2_workspace/src/install/local_setup.sh'
+[4.510s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/vscode_ros2_workspace/src/install/_local_setup_util_sh.py'
+[4.513s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/vscode_ros2_workspace/src/install/setup.sh'
+[4.520s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/vscode_ros2_workspace/src/install/local_setup.bash'
+[4.522s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/vscode_ros2_workspace/src/install/setup.bash'
+[4.526s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/vscode_ros2_workspace/src/install/local_setup.zsh'
+[4.528s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/vscode_ros2_workspace/src/install/setup.zsh'

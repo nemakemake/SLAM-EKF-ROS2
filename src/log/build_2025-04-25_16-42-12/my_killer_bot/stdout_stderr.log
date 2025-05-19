@@ -1,0 +1,54 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+-- Install configuration: ""
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/my_killer_bot.launch_old.py
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/mega.launch.py
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/my_killer_bot.launch.py
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/gazebo.launch.py
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf/my_killer_bot.urdf.xacro
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf/my_killer_bot.urdf_old.xacro
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config/diff_drive_controllers.yaml
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config/four_wheel_diff_controller.yaml
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/rviz
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/rviz/urdf.rviz
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds/empty.world
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds/simple_world.sdf
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/package_run_dependencies/my_killer_bot
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/parent_prefix_path/my_killer_bot
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/ament_prefix_path.sh
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/ament_prefix_path.dsv
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/path.sh
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/path.dsv
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.bash
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.sh
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.zsh
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.dsv
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.dsv
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/packages/my_killer_bot
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/cmake/my_killer_botConfig.cmake
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/cmake/my_killer_botConfig-version.cmake
+-- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.xml

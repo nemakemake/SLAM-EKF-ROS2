@@ -1,0 +1,4 @@
+Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot

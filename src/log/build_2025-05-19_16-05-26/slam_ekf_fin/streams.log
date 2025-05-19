@@ -1,0 +1,21 @@
+[0.741s] Invoking command in '/workspaces/vscode_ros2_workspace/src/slam_ekf_fin': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf_fin build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log --single-version-externally-managed install_data
+[0.919s] running egg_info
+[0.920s] writing ../build/slam_ekf_fin/slam_ekf_fin.egg-info/PKG-INFO
+[0.920s] writing dependency_links to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/dependency_links.txt
+[0.921s] writing entry points to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/entry_points.txt
+[0.921s] writing requirements to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/requires.txt
+[0.921s] writing top-level names to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/top_level.txt
+[0.922s] reading manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+[0.923s] writing manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+[0.923s] running build
+[0.923s] running build_py
+[0.923s] running install
+[0.923s] running install_lib
+[0.924s] running install_data
+[0.924s] running install_egg_info
+[0.926s] removing '/workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf_fin-0.0.0-py3.10.egg-info' (and everything under it)
+[0.926s] Copying ../build/slam_ekf_fin/slam_ekf_fin.egg-info to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf_fin-0.0.0-py3.10.egg-info
+[0.927s] running install_scripts
+[0.944s] Installing slam_ekf script to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/slam_ekf_fin
+[0.944s] writing list of installed files to '/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log'
+[0.976s] Invoked command in '/workspaces/vscode_ros2_workspace/src/slam_ekf_fin' returned '0': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf_fin build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log --single-version-externally-managed install_data

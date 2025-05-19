@@ -1,0 +1,49 @@
+running egg_info
+creating ../build/slam_ekf_fin/slam_ekf_fin.egg-info
+writing ../build/slam_ekf_fin/slam_ekf_fin.egg-info/PKG-INFO
+writing dependency_links to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/dependency_links.txt
+writing entry points to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/entry_points.txt
+writing requirements to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/requires.txt
+writing top-level names to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/top_level.txt
+writing manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+reading manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+writing manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build
+creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib
+creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+copying slam_ekf/util.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+copying slam_ekf/__init__.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+copying slam_ekf/slam_ekf_node.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+running install
+running install_lib
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/util.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/__init__.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/slam_ekf_node.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/util.py to util.cpython-310.pyc
+byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/__init__.py to __init__.cpython-310.pyc
+byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/slam_ekf_node.py to slam_ekf_node.cpython-310.pyc
+running install_data
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index/packages
+copying resource/slam_ekf_fin -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index/packages
+copying package.xml -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+copying model/turtlebot3_world/model.config -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+copying model/turtlebot3_world/model.sdf -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+copying model/turtlebot3_world/meshes/wall.dae -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+copying model/turtlebot3_world/meshes/hexagon.dae -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/launch
+copying launch/turtlebot3_world.launch.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/launch/
+creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/worlds
+copying worlds/turtlebot3_world.world -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/worlds/
+running install_egg_info
+Copying ../build/slam_ekf_fin/slam_ekf_fin.egg-info to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf_fin-0.0.0-py3.10.egg-info
+running install_scripts
+Installing slam_ekf script to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/slam_ekf_fin
+writing list of installed files to '/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log'

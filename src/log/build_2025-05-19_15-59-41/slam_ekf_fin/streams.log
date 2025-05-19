@@ -1,0 +1,51 @@
+[1.010s] Invoking command in '/workspaces/vscode_ros2_workspace/src/slam_ekf_fin': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf_fin build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log --single-version-externally-managed install_data
+[1.216s] running egg_info
+[1.217s] creating ../build/slam_ekf_fin/slam_ekf_fin.egg-info
+[1.217s] writing ../build/slam_ekf_fin/slam_ekf_fin.egg-info/PKG-INFO
+[1.217s] writing dependency_links to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/dependency_links.txt
+[1.217s] writing entry points to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/entry_points.txt
+[1.218s] writing requirements to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/requires.txt
+[1.218s] writing top-level names to ../build/slam_ekf_fin/slam_ekf_fin.egg-info/top_level.txt
+[1.218s] writing manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+[1.219s] reading manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+[1.220s] writing manifest file '../build/slam_ekf_fin/slam_ekf_fin.egg-info/SOURCES.txt'
+[1.220s] running build
+[1.220s] running build_py
+[1.220s] creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build
+[1.220s] creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib
+[1.220s] creating /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+[1.221s] copying slam_ekf/util.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+[1.221s] copying slam_ekf/__init__.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+[1.221s] copying slam_ekf/slam_ekf_node.py -> /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf
+[1.221s] running install
+[1.221s] running install_lib
+[1.222s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+[1.222s] copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/util.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+[1.222s] copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/__init__.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+[1.223s] copying /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build/lib/slam_ekf/slam_ekf_node.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf
+[1.223s] byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/util.py to util.cpython-310.pyc
+[1.224s] byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/__init__.py to __init__.cpython-310.pyc
+[1.224s] byte-compiling /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf/slam_ekf_node.py to slam_ekf_node.cpython-310.pyc
+[1.228s] running install_data
+[1.228s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index
+[1.228s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index
+[1.228s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index/packages
+[1.228s] copying resource/slam_ekf_fin -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/ament_index/resource_index/packages
+[1.228s] copying package.xml -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin
+[1.229s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model
+[1.229s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+[1.229s] copying model/turtlebot3_world/model.config -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+[1.230s] copying model/turtlebot3_world/model.sdf -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world
+[1.230s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+[1.230s] copying model/turtlebot3_world/meshes/wall.dae -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+[1.231s] copying model/turtlebot3_world/meshes/hexagon.dae -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/model/turtlebot3_world/meshes
+[1.231s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/launch
+[1.232s] copying launch/turtlebot3_world.launch.py -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/launch/
+[1.232s] creating /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/worlds
+[1.232s] copying worlds/turtlebot3_world.world -> /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/share/slam_ekf_fin/worlds/
+[1.232s] running install_egg_info
+[1.234s] Copying ../build/slam_ekf_fin/slam_ekf_fin.egg-info to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages/slam_ekf_fin-0.0.0-py3.10.egg-info
+[1.235s] running install_scripts
+[1.253s] Installing slam_ekf script to /workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/slam_ekf_fin
+[1.253s] writing list of installed files to '/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log'
+[1.290s] Invoked command in '/workspaces/vscode_ros2_workspace/src/slam_ekf_fin' returned '0': PYTHONPATH=/workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspaces/vscode_ros2_workspace/src/install/slam_ekf_fin/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/slam_ekf_fin build --build-base /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/build install --record /workspaces/vscode_ros2_workspace/src/build/slam_ekf_fin/install.log --single-version-externally-managed install_data

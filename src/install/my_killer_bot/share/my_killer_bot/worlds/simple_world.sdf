@@ -1,0 +1,37 @@
+<sdf version="1.6">
+  <world name="simple_world">
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <model name="red_cylinder">
+      <pose>1.0 0.0 0.25 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <cylinder>
+              <radius>0.25</radius>
+              <length>0.50</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 0 0 1</ambient>
+            <diffuse>1 0 0 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <cylinder>
+              <radius>0.25</radius>
+              <length>0.50</length>
+            </cylinder>
+          </geometry>
+        </collision>
+        <pose>0 0 0.25 0 0 0</pose>
+      </link>
+      <static>1</static>
+    </model>
+  </world>
+</sdf>

@@ -1,0 +1,56 @@
+# File: config/my_cart_controllers.yaml
+#
+# This configuration is loaded by controller_manager
+# via:
+#   ros2 control load_controller --set-state start diff_drive_controller
+# The same file may be referenced in a launch file with
+#   <arg name="controllers_file" default="$(find-pkg-share my_cart_bringup)/config/my_cart_controllers.yaml"/>
+
+controller_manager:
+  ros__parameters:
+    update_rate: 50          # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+      # --------------------------------------------------
+      # Joint names (MUST match joints declared in URDF)
+      left_wheel_names:  ['front_left_wheel_joint']
+      right_wheel_names: ['front_right_wheel_joint']
+
+      # --------------------------------------------------
+      # Robot frames
+      base_frame_id:       base_link
+      odom_frame_id:       odom
+
+      # --------------------------------------------------
+      # Geometry (synchronise with URDF/Xacro parameters)
+      wheel_separation:    0.16       # m  (distance between the two driven wheels)
+      wheel_radius:        0.033      # m
+
+      # --------------------------------------------------
+      # Dynamics / limits
+      cmd_vel_timeout:     0.5        # s  — drop to zero after this
+      publish_rate:        50         # Hz  — odom + TF
+      enable_odom_tf:      true
+      use_stamped_vel:     false
+
+      # Velocity & acceleration limits
+      linear:
+        x:
+          has_velocity_limits: true
+          max_velocity:        0.6     # m/s
+          has_acceleration_limits: true
+          max_acceleration:    1.0     # m/s^2
+      angular:
+        z:
+          has_velocity_limits: true
+          max_velocity:        3.0     # rad/s
+          has_acceleration_limits: true
+          max_acceleration:    6.0     # rad/s^2
+
+      # Open-loop mode publishes odom from wheel commands, not feedback.
+      open_loop: false

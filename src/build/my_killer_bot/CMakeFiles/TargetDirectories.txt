@@ -1,0 +1,9 @@
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/uninstall.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/my_killer_bot_uninstall.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/test.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/edit_cache.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/rebuild_cache.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/list_install_components.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/install.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/install/local.dir
+/workspaces/vscode_ros2_workspace/src/build/my_killer_bot/CMakeFiles/install/strip.dir

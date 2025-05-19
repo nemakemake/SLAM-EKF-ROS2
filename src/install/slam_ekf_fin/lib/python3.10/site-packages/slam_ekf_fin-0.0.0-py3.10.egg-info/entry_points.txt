@@ -1,0 +1,3 @@
+[console_scripts]
+slam_ekf = slam_ekf.slam_ekf_node:main
+

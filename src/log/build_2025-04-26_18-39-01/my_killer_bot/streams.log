@@ -1,0 +1,36 @@
+[0.059s] Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[0.647s] Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --build /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[0.667s] Invoking command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
+[0.682s] -- Install configuration: ""
+[0.683s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch
+[0.684s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/my_killer_bot.launch_old.py
+[0.684s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/mega.launch.py
+[0.685s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/my_killer_bot.launch.py
+[0.685s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/launch/gazebo.launch.py
+[0.686s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf
+[0.686s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf/my_killer_bot.urdf.xacro
+[0.687s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/urdf/my_killer_bot.urdf_old.xacro
+[0.688s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config
+[0.688s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config/diff_drive_controllers.yaml
+[0.688s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/config/four_wheel_diff_controller.yaml
+[0.688s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/rviz
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/rviz/urdf.rviz
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds/empty.world
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/worlds/simple_world.sdf
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/package_run_dependencies/my_killer_bot
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/parent_prefix_path/my_killer_bot
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/ament_prefix_path.sh
+[0.689s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/ament_prefix_path.dsv
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/path.sh
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/environment/path.dsv
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.bash
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.sh
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.zsh
+[0.690s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/local_setup.dsv
+[0.690s] -- Installing: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.dsv
+[0.691s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/ament_index/resource_index/packages/my_killer_bot
+[0.691s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/cmake/my_killer_botConfig.cmake
+[0.692s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/cmake/my_killer_botConfig-version.cmake
+[0.692s] -- Up-to-date: /workspaces/vscode_ros2_workspace/src/install/my_killer_bot/share/my_killer_bot/package.xml
+[0.695s] Invoked command in '/workspaces/vscode_ros2_workspace/src/build/my_killer_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspaces/vscode_ros2_workspace/src/install/slam_ekf:/opt/ros/humble /usr/bin/cmake --install /workspaces/vscode_ros2_workspace/src/build/my_killer_bot
